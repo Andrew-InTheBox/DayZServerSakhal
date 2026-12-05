@@ -14,7 +14,7 @@
         },
         {
             "m_Label": "Twitter",
-            "m_Icon": "set:expansion_iconset image:icon_twitter",
+            "m_Icon": "set:brand image:x_twitter",
             "m_URL": "https://www.google.com/"
         }
     ]

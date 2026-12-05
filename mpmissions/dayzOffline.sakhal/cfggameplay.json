@@ -1,5 +1,5 @@
 {
-	"version": 122,
+	"version": 123,
 	"GeneralData":
 	{
 		"disableBaseDamage": false,
@@ -9,14 +9,14 @@
 	},
     "PlayerData":
 	{
-		"disablePersonalLight": true,
+		"disablePersonalLight": false,
 		"StaminaData":
 		{
 			"sprintStaminaModifierErc": 1.0,
 			"sprintStaminaModifierCro": 1.0,
 			"staminaWeightLimitThreshold": 6000.0,
 			"staminaMax": 100.0,
-			"staminaKgToStaminaPercentPenalty": 1.50,
+			"staminaKgToStaminaPercentPenalty": 1.75,
 			"staminaMinCap": 5.0,
 			"sprintSwimmingStaminaModifier": 1.0,
 			"sprintLadderStaminaModifier": 1.0,
@@ -33,7 +33,7 @@
 		"MovementData":
 		{
 			"timeToStrafeJog": 0.1,
-			"rotationSpeedJog": 0.3,
+			"rotationSpeedJog": 0.15,
 			"timeToSprint": 0.45,
 			"timeToStrafeSprint": 0.3,
 			"rotationSpeedSprint": 0.15,
@@ -44,11 +44,16 @@
 			"staminaDepletionSpeed": 10.0,
 			"healthDepletionSpeed": 10.0,
 			"shockDepletionSpeed": 10.0
+		},
+		"WeaponObstructionData":
+		{
+			"staticMode": 1,
+			"dynamicMode": 1
 		}
 	},
 	"WorldsData":
 	{
-		"lightingConfig": 1,
+		"lightingConfig": 2,
 		"objectSpawnersArr": [],
 		"environmentMinTemps": [-6.5, -9.5, -6.5, -9.5, 2, 6, 9, 10, 6, 1, -5, -10],
 		"environmentMaxTemps": [-3, -5, -3, -5, 9, 14, 16, 17, 14, 8, 1, -3],
@@ -69,13 +74,17 @@
 			"disableHeightPlacementCheck": false,
 			"disableIsUnderwaterCheck": false,
 			"disableIsInTerrainCheck": false,
+			"disableColdAreaPlacementCheck": false,
 			"disallowedTypesInUnderground": ["FenceKit","TerritoryFlagKit","WatchtowerKit"]
 		},
 		"ConstructionData":
 		{
 			"disablePerformRoofCheck": false,
 			"disableIsCollidingCheck": false,
-			"disableDistanceCheck": false
+			"disableDistanceCheck": false,
+			"disableItemFalling": false,
+			"disableDropAttachmentsOnFall": false,
+			"disableRefundMaterialsOnFall": false
 		}
 	},
 	"UIData":
@@ -95,9 +104,19 @@
 	},
 	"MapData":
 	{
-		"ignoreMapOwnership": true,
+		"ignoreMapOwnership": false,
 		"ignoreNavItemsOwnership": false,
-		"displayPlayerPosition": true,
+		"displayPlayerPosition": false,
 		"displayNavInfo": true
+	},
+	"VehicleData":
+	{
+		"boatDecayMultiplier": 1,
+   	 	"motorbikeDecayMultiplier": 2,
+    	"carDecayMultiplier": 0,
+		"canDetachAttachedCarWheels": true,
+		"canDamageAttachedCarWheels": true,
+		"canDetachAttachedBikeWheels": true,
+		"canDamageAttachedBikeWheels": true
 	}
 }

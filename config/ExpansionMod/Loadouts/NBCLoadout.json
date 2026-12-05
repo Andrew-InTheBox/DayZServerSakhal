@@ -45,7 +45,7 @@
                         {
                             "ClassName": "Mag_IJ70_8Rnd",
                             "Include": "",
-                            "Chance": 0.30000001192092896,
+                            "Chance": 0.30000001192092898,
                             "Quantity": {
                                 "Min": 0.0,
                                 "Max": 0.0
@@ -59,7 +59,7 @@
                         {
                             "ClassName": "Mag_IJ70_8Rnd",
                             "Include": "",
-                            "Chance": 0.20000000298023224,
+                            "Chance": 0.20000000298023225,
                             "Quantity": {
                                 "Min": 0.0,
                                 "Max": 0.0
@@ -380,7 +380,7 @@
         {
             "ClassName": "BandageDressing",
             "Include": "",
-            "Chance": 0.15000000596046448,
+            "Chance": 0.15000000596046449,
             "Quantity": {
                 "Min": 0.0,
                 "Max": 0.0
@@ -394,7 +394,7 @@
         {
             "ClassName": "GasMask_Filter",
             "Include": "",
-            "Chance": 0.15000000596046448,
+            "Chance": 0.15000000596046449,
             "Quantity": {
                 "Min": 0.0,
                 "Max": 0.0
@@ -451,388 +451,7 @@
                                 }
                             ],
                             "InventoryAttachments": [],
-                            "InventoryCargo": [
-                                {
-                                    "ClassName": "Ammo_12gaSlug",
-                                    "Include": "",
-                                    "Chance": 0.45,
-                                    "Quantity": {
-                                        "Min": 0.6,
-                                        "Max": 1.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "Ammo_22",
-                                    "Include": "",
-                                    "Chance": 0.45,
-                                    "Quantity": {
-                                        "Min": 0.6,
-                                        "Max": 1.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "Ammo_308Win",
-                                    "Include": "",
-                                    "Chance": 0.45,
-                                    "Quantity": {
-                                        "Min": 0.6,
-                                        "Max": 1.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "Ammo_357",
-                                    "Include": "",
-                                    "Chance": 0.45,
-                                    "Quantity": {
-                                        "Min": 0.6,
-                                        "Max": 1.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "Ammo_380",
-                                    "Include": "",
-                                    "Chance": 0.45,
-                                    "Quantity": {
-                                        "Min": 0.6,
-                                        "Max": 1.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "Ammo_45ACP",
-                                    "Include": "",
-                                    "Chance": 0.45,
-                                    "Quantity": {
-                                        "Min": 0.6,
-                                        "Max": 1.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "Ammo_545x39",
-                                    "Include": "",
-                                    "Chance": 0.45,
-                                    "Quantity": {
-                                        "Min": 0.6,
-                                        "Max": 1.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "Ammo_556x45",
-                                    "Include": "",
-                                    "Chance": 0.45,
-                                    "Quantity": {
-                                        "Min": 0.6,
-                                        "Max": 1.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "Ammo_556x45",
-                                    "Include": "",
-                                    "Chance": 1.0,
-                                    "Quantity": {
-                                        "Min": 1.0,
-                                        "Max": 1.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "Ammo_762x39",
-                                    "Include": "",
-                                    "Chance": 0.45,
-                                    "Quantity": {
-                                        "Min": 0.6,
-                                        "Max": 1.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "Ammo_762x54",
-                                    "Include": "",
-                                    "Chance": 0.45,
-                                    "Quantity": {
-                                        "Min": 0.6,
-                                        "Max": 1.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "Ammo_9x19",
-                                    "Include": "",
-                                    "Chance": 0.45,
-                                    "Quantity": {
-                                        "Min": 0.6,
-                                        "Max": 1.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "Ammo_9x39",
-                                    "Include": "",
-                                    "Chance": 0.45,
-                                    "Quantity": {
-                                        "Min": 0.6,
-                                        "Max": 1.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "Ammo_9x39AP",
-                                    "Include": "",
-                                    "Chance": 0.45,
-                                    "Quantity": {
-                                        "Min": 0.6,
-                                        "Max": 1.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "BakedBeansCan",
-                                    "Include": "",
-                                    "Chance": 0.5,
-                                    "Quantity": {
-                                        "Min": 0.0,
-                                        "Max": 0.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "BrisketSpread",
-                                    "Include": "",
-                                    "Chance": 0.5,
-                                    "Quantity": {
-                                        "Min": 0.0,
-                                        "Max": 0.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "Matchbox",
-                                    "Include": "",
-                                    "Chance": 0.5,
-                                    "Quantity": {
-                                        "Min": 0.0,
-                                        "Max": 0.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "CombatKnife",
-                                    "Include": "",
-                                    "Chance": 0.5,
-                                    "Quantity": {
-                                        "Min": 0.0,
-                                        "Max": 0.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                },
-                                {
-                                    "ClassName": "CanOpener",
-                                    "Include": "",
-                                    "Chance": 0.5,
-                                    "Quantity": {
-                                        "Min": 0.0,
-                                        "Max": 0.0
-                                    },
-                                    "Health": [
-                                        {
-                                            "Min": 1.0,
-                                            "Max": 1.0,
-                                            "Zone": ""
-                                        }
-                                    ],
-                                    "InventoryAttachments": [],
-                                    "InventoryCargo": [],
-                                    "ConstructionPartsBuilt": [],
-                                    "Sets": []
-                                }
-                            ],
+                            "InventoryCargo": [],
                             "ConstructionPartsBuilt": [],
                             "Sets": []
                         }
@@ -1126,7 +745,7 @@
                                         {
                                             "ClassName": "AK_PlasticBttstck",
                                             "Include": "",
-                                            "Chance": 0.30000001192092896,
+                                            "Chance": 0.30000001192092898,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -1140,7 +759,7 @@
                                         {
                                             "ClassName": "AK_FoldingBttstck",
                                             "Include": "",
-                                            "Chance": 0.30000001192092896,
+                                            "Chance": 0.30000001192092898,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -1224,7 +843,7 @@
                                         {
                                             "ClassName": "KobraOptic",
                                             "Include": "",
-                                            "Chance": 0.20000000298023224,
+                                            "Chance": 0.20000000298023225,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -1258,7 +877,7 @@
                                         {
                                             "ClassName": "PSO1Optic",
                                             "Include": "",
-                                            "Chance": 0.20000000298023224,
+                                            "Chance": 0.20000000298023225,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -1317,7 +936,7 @@
                 {
                     "ClassName": "Mag_AK101_30Rnd",
                     "Include": "",
-                    "Chance": 0.15000000596046448,
+                    "Chance": 0.15000000596046449,
                     "Quantity": {
                         "Min": 0.0,
                         "Max": 0.0
@@ -1375,7 +994,7 @@
                                         {
                                             "ClassName": "AK_PlasticBttstck",
                                             "Include": "",
-                                            "Chance": 0.30000001192092896,
+                                            "Chance": 0.30000001192092898,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -1389,7 +1008,7 @@
                                         {
                                             "ClassName": "AK_FoldingBttstck",
                                             "Include": "",
-                                            "Chance": 0.30000001192092896,
+                                            "Chance": 0.30000001192092898,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -1487,7 +1106,7 @@
                                         {
                                             "ClassName": "KobraOptic",
                                             "Include": "",
-                                            "Chance": 0.20000000298023224,
+                                            "Chance": 0.20000000298023225,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -1521,7 +1140,7 @@
                                         {
                                             "ClassName": "PSO1Optic",
                                             "Include": "",
-                                            "Chance": 0.20000000298023224,
+                                            "Chance": 0.20000000298023225,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -1580,7 +1199,7 @@
                 {
                     "ClassName": "Mag_AK74_30Rnd",
                     "Include": "",
-                    "Chance": 0.15000000596046448,
+                    "Chance": 0.15000000596046449,
                     "Quantity": {
                         "Min": 0.0,
                         "Max": 0.0
@@ -1711,7 +1330,7 @@
                 {
                     "ClassName": "Mag_AK74_30Rnd",
                     "Include": "",
-                    "Chance": 0.15000000596046448,
+                    "Chance": 0.15000000596046449,
                     "Quantity": {
                         "Min": 0.0,
                         "Max": 0.0
@@ -1783,7 +1402,7 @@
                                         {
                                             "ClassName": "AK_PlasticBttstck",
                                             "Include": "",
-                                            "Chance": 0.30000001192092896,
+                                            "Chance": 0.30000001192092898,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -1797,7 +1416,7 @@
                                         {
                                             "ClassName": "AK_FoldingBttstck",
                                             "Include": "",
-                                            "Chance": 0.30000001192092896,
+                                            "Chance": 0.30000001192092898,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -1881,7 +1500,7 @@
                                         {
                                             "ClassName": "KobraOptic",
                                             "Include": "",
-                                            "Chance": 0.20000000298023224,
+                                            "Chance": 0.20000000298023225,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -1915,7 +1534,7 @@
                                         {
                                             "ClassName": "PSO1Optic",
                                             "Include": "",
-                                            "Chance": 0.20000000298023224,
+                                            "Chance": 0.20000000298023225,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -1974,7 +1593,7 @@
                 {
                     "ClassName": "Mag_AKM_30Rnd",
                     "Include": "",
-                    "Chance": 0.15000000596046448,
+                    "Chance": 0.15000000596046449,
                     "Quantity": {
                         "Min": 0.0,
                         "Max": 0.0
@@ -2032,7 +1651,7 @@
                                         {
                                             "ClassName": "PSO1Optic",
                                             "Include": "",
-                                            "Chance": 0.20000000298023224,
+                                            "Chance": 0.20000000298023225,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -2091,7 +1710,7 @@
                 {
                     "ClassName": "Mag_SVD_10Rnd",
                     "Include": "",
-                    "Chance": 0.15000000596046448,
+                    "Chance": 0.15000000596046449,
                     "Quantity": {
                         "Min": 0.0,
                         "Max": 0.0
@@ -2163,7 +1782,7 @@
                                         {
                                             "ClassName": "PistolSuppressor",
                                             "Include": "",
-                                            "Chance": 0.20000000298023224,
+                                            "Chance": 0.20000000298023225,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -2177,7 +1796,7 @@
                                         {
                                             "ClassName": "KobraOptic",
                                             "Include": "",
-                                            "Chance": 0.20000000298023224,
+                                            "Chance": 0.20000000298023225,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -2236,7 +1855,7 @@
                 {
                     "ClassName": "Mag_PP19_64Rnd",
                     "Include": "",
-                    "Chance": 0.15000000596046448,
+                    "Chance": 0.15000000596046449,
                     "Quantity": {
                         "Min": 0.0,
                         "Max": 0.0
@@ -2322,7 +1941,7 @@
                                         {
                                             "ClassName": "ACOGOptic",
                                             "Include": "",
-                                            "Chance": 0.20000000298023224,
+                                            "Chance": 0.20000000298023225,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -2336,7 +1955,7 @@
                                         {
                                             "ClassName": "ReflexOptic",
                                             "Include": "",
-                                            "Chance": 0.20000000298023224,
+                                            "Chance": 0.20000000298023225,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -2395,7 +2014,7 @@
                 {
                     "ClassName": "Mag_FAL_20Rnd",
                     "Include": "",
-                    "Chance": 0.15000000596046448,
+                    "Chance": 0.15000000596046449,
                     "Quantity": {
                         "Min": 0.0,
                         "Max": 0.0
@@ -2459,7 +2078,7 @@
                                         {
                                             "ClassName": "ACOGOptic",
                                             "Include": "",
-                                            "Chance": 0.30000001192092896,
+                                            "Chance": 0.30000001192092898,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -2473,7 +2092,7 @@
                                         {
                                             "ClassName": "ACOGOptic_6x",
                                             "Include": "",
-                                            "Chance": 0.15000000596046448,
+                                            "Chance": 0.15000000596046449,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -2614,7 +2233,7 @@
                 {
                     "ClassName": "Mag_Scout_5Rnd",
                     "Include": "",
-                    "Chance": 0.15000000596046448,
+                    "Chance": 0.15000000596046449,
                     "Quantity": {
                         "Min": 0.0,
                         "Max": 0.0
@@ -2703,7 +2322,7 @@
                 {
                     "ClassName": "Mag_FAMAS_25Rnd",
                     "Include": "",
-                    "Chance": 0.15000000596046448,
+                    "Chance": 0.15000000596046449,
                     "Quantity": {
                         "Min": 0.0,
                         "Max": 0.0
@@ -2837,7 +2456,7 @@
                                         {
                                             "ClassName": "M4_CQBBttstck",
                                             "Include": "",
-                                            "Chance": 0.33000001311302185,
+                                            "Chance": 0.33000001311302187,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -2851,7 +2470,7 @@
                                         {
                                             "ClassName": "M4_MPBttstck",
                                             "Include": "",
-                                            "Chance": 0.33000001311302185,
+                                            "Chance": 0.33000001311302187,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -2879,7 +2498,7 @@
                                         {
                                             "ClassName": "M4_MPHndgrd",
                                             "Include": "",
-                                            "Chance": 0.33000001311302185,
+                                            "Chance": 0.33000001311302187,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -2907,7 +2526,7 @@
                                         {
                                             "ClassName": "M4_RISHndgrd",
                                             "Include": "",
-                                            "Chance": 0.33000001311302185,
+                                            "Chance": 0.33000001311302187,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -2921,7 +2540,7 @@
                                         {
                                             "ClassName": "ACOGOptic",
                                             "Include": "",
-                                            "Chance": 0.30000001192092896,
+                                            "Chance": 0.30000001192092898,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -3124,7 +2743,7 @@
                 {
                     "ClassName": "Mag_STANAG_30Rnd",
                     "Include": "",
-                    "Chance": 0.15000000596046448,
+                    "Chance": 0.15000000596046449,
                     "Quantity": {
                         "Min": 0.0,
                         "Max": 0.0
@@ -3213,7 +2832,7 @@
                 {
                     "ClassName": "Mag_Aug_30Rnd",
                     "Include": "",
-                    "Chance": 0.15000000596046448,
+                    "Chance": 0.15000000596046449,
                     "Quantity": {
                         "Min": 0.0,
                         "Max": 0.0
@@ -3277,7 +2896,7 @@
                                         {
                                             "ClassName": "ACOGOptic",
                                             "Include": "",
-                                            "Chance": 0.30000001192092896,
+                                            "Chance": 0.30000001192092898,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -3466,7 +3085,7 @@
                 {
                     "ClassName": "Mag_Aug_30Rnd",
                     "Include": "",
-                    "Chance": 0.15000000596046448,
+                    "Chance": 0.15000000596046449,
                     "Quantity": {
                         "Min": 0.0,
                         "Max": 0.0
@@ -3516,7 +3135,7 @@
                                         {
                                             "ClassName": "Mag_STANAG_60Rnd",
                                             "Include": "",
-                                            "Chance": 0.20000000298023224,
+                                            "Chance": 0.20000000298023225,
                                             "Quantity": {
                                                 "Min": 0.0,
                                                 "Max": 0.0
@@ -3569,7 +3188,7 @@
                 {
                     "ClassName": "Mag_STANAG_30Rnd",
                     "Include": "",
-                    "Chance": 0.15000000596046448,
+                    "Chance": 0.15000000596046449,
                     "Quantity": {
                         "Min": 0.0,
                         "Max": 0.0

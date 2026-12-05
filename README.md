@@ -6,6 +6,10 @@ The default updater copies game files from the stock Steam `DayZServer` install 
 
 Folders beginning with `@` load for clients. Folders beginning with `_@` load server-side. Workshop mods are represented in Git by `meta.cpp` stubs. The locally maintained `_@Heatmap` is kept in Git with its payload. Both updater modes skip Heatmap by folder name and Workshop ID, and the launcher still loads it server-side.
 
-The active mission is `mpmissions/dayzOffline.sakhal`. It uses the existing Sakhal Expansion configuration and stock DayZ 1.30 Sakhal motorbike spawns. Airborne AI generates its own profile settings on first startup and uses the installed Expansion AI and Admiral's Parachute mods.
+The active mission is `mpmissions/dayzOffline.sakhal`, rebuilt from the stock Steam DayZ 1.30 mission. Its `expansion_ce` folder retains the previous Expansion economy files. The mission loads the Expansion loot and attachment XMLs and uses the stock vehicle events. The retained `expansion_events.xml` is a reference for legacy vehicle variants that are absent from the current economy.
+
+Expansion generates its mission settings and `config/ExpansionMod` profile files on first boot. Review the generated `AIPatrolSettings.json` before tuning patrols. Expansion uses `AILocationSettings.json` for roaming destinations and can populate them from Sakhal's named locations. Airborne AI generates its own settings and uses the installed Expansion AI and Admiral's Parachute mods.
+
+The previous configuration is available in Git at `6b4b54c`. The local `_backups/pre-fresh-sakhal-6b4b54c` directory holds the old mission, world persistence, and Expansion profile.
 
 Sakhal and Nasdara both default to port 2302. Configure distinct game and Steam query ports if running them together.

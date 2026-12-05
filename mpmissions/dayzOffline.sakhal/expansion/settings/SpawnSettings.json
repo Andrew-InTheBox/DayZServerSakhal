@@ -1,28 +1,6 @@
 {
     "m_Version": 7,
-    "SpawnLocations": [
-        {
-            "Name": "Jasnomorsk",
-            "Positions": [
-                [
-                    8110.66,
-                    19.7913,
-                    13557.9
-                ],
-                [
-                    7818.06,
-                    12.7211,
-                    13421
-                ],
-                [
-                    8028.93,
-                    12.9924,
-                    13339.2
-                ]
-            ],
-            "UseCooldown": 0
-        }
-    ],
+    "SpawnLocations": [],
     "StartingClothing": {
         "EnableCustomClothing": 1,
         "SetRandomHealth": 1,
@@ -71,7 +49,7 @@
             "TaloonBag_Violet"
         ]
     },
-    "EnableSpawnSelection": 1,
+    "EnableSpawnSelection": 0,
     "SpawnOnTerritory": 0,
     "StartingGear": {
         "EnableStartingGear": 1,
@@ -85,11 +63,6 @@
             },
             {
                 "ClassName": "Apple",
-                "Quantity": -1,
-                "Attachments": []
-            },
-            {
-                "ClassName": "Chemlight_Green",
                 "Quantity": -1,
                 "Attachments": []
             }
