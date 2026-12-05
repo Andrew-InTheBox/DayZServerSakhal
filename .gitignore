@@ -1,4 +1,15 @@
-/@*/
+# Keep Workshop metadata so a checkout can discover and install enabled mods.
+/@*/*
+!/@*/meta.cpp
+/_@*/*
+!/_@*/meta.cpp
+/.env
+/.steamcmd-server/
+/steamapps/
+/.tmp/
+/config/Heatmap/
+/dayz.gproj
+/battleye/
 *.exe
 *.RPT
 *.ADM
@@ -14,7 +25,9 @@
 /dta
 /keys
 /addons
-/mpmissions/*/storage_1/
+/mpmissions/*/storage_*/
 /appcache
 /logs
-mpmissions/*/storage_1/players.db
+
+# Heatmap is maintained locally. Keep the mod files, including its packed PBO.
+!/_@Heatmap/**

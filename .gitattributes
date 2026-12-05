@@ -1,0 +1,4 @@
+# Normalize Workshop metadata even when Steam writes it with CRLF.
+/@*/meta.cpp text eol=lf
+/_@*/meta.cpp text eol=lf
+/start_autoMods.bat text eol=crlf
