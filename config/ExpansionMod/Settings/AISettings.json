@@ -10,7 +10,9 @@
     "DamageReceivedMultiplier": 1.0,
     "ShoryukenChance": 0.10,
     "ShoryukenDamageMultiplier": 3.0,
-    "Admins": [],
+    "Admins": [
+        "76561198081075225"
+    ],
     "Vaulting": 1,
     "SniperProneDistanceThreshold": 0.0,
     "AggressionTimeout": 120.0,
