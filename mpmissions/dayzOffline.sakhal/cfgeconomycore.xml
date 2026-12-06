@@ -41,4 +41,8 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 		<file name="expansion_types.xml" type="types" />
 		<file name="expansion_spawnabletypes.xml" type="spawnabletypes" />
 	</ce>
+	<!-- Airborne AI items -->
+	<ce folder="db/airborne_ai">
+		<file name="airborne_types.xml" type="types" />
+	</ce>
 </economycore>
