@@ -10,6 +10,16 @@ The active mission is `mpmissions/dayzOffline.sakhal`, rebuilt from the stock St
 
 Expansion generates its mission settings and `config/ExpansionMod` profile files on first boot. Review the generated `AIPatrolSettings.json` before tuning patrols. Expansion uses `AILocationSettings.json` for roaming destinations and can populate them from Sakhal's named locations. Airborne AI generates its own settings and uses the installed Expansion AI and Admiral's Parachute mods.
 
+The active Expansion patrols use Nasdara's tuning for Sakhal's roaming routes, Mi-8 crash, and two police sedan wreck variants. The Spatial AI addon remains installed and defaults to disabled. Set `ENABLE_SPATIAL_AI=1` in `.env` to load it again. Airborne AI uses its own settings.
+
 The previous configuration is available in Git at `6b4b54c`. The local `_backups/pre-fresh-sakhal-6b4b54c` directory holds the old mission, world persistence, and Expansion profile.
 
 Sakhal and Nasdara both default to port 2302. Configure distinct game and Steam query ports if running them together.
+
+## Updating an existing server
+
+Run `git fetch origin` and review `git status --short --branch` and `git diff --name-status HEAD origin/master`. Stop the server and its restart launcher before backing up the active mission and its `storage_*` directories, the active profile, `serverDZ.cfg`, `.env`, and the ban and whitelist files. Save the backup outside the checkout.
+
+This migration removes previously tracked runtime and host-owned files from Git. The first pull can remove those files from the checkout. Preserve and restore the host's `ban.txt`, `whitelist.txt`, `config/Users/`, `config/CommunityOnlineTools/Webhooks.json`, and the `Permissions/` and `Players/` directories under `config/PermissionsFramework/`. DayZ can regenerate `config/DataCache/`. Preserve local edits to the host's `serverDZ.cfg` and reapply the host's `Admins` list to the shared Expansion `AISettings.json` after the update. Keep the updated shared role definitions, patrol settings and loot-drop definitions when restoring host data.
+
+Resolve local changes that overlap incoming files, then run `git pull --ff-only`. Restore the host files before running `start_autoMods.bat --update-only`. Check the server and Workshop sources in the host's `.env` before launching. The tracked `serverDZ.cfg` provides a baseline for new installs. Existing servers should keep their own instance settings and passwords.

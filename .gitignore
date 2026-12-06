@@ -9,6 +9,17 @@
 /.tmp/
 /_backups/
 /config/Heatmap/
+/config/DataCache/
+/config/Users/
+/config/cf_findfile_dz130_test
+/config/CommunityOnlineTools/Webhooks.json
+/config/CommunityOnlineTools/AntiCheat/flags.json
+/config/CommunityOnlineTools/MapEditor/map.json
+/config/PermissionsFramework/Permissions/
+/config/PermissionsFramework/Players/
+/config/ExpansionMod/Market_Analysis/
+/ban.txt
+/whitelist.txt
 /dayz.gproj
 /battleye/
 *.exe
@@ -29,6 +40,18 @@
 /mpmissions/*/storage_*/
 /appcache
 /logs
+
+# Generated helper reports, map plots, and exports
+/custom_scripts/**/output/**
+!/custom_scripts/**/output/.gitkeep
+/custom_scripts/output.csv
+/custom_scripts/loadouts_output.csv
+/custom_scripts/quest_analysis_report.txt
+quest_report.txt
+missing_items.txt
+SNAFU_types_modified.xml
+Snafu_Weapons_modified.json
+__pycache__/
 
 # Heatmap is maintained locally. Keep the mod files, including its packed PBO.
 !/_@Heatmap/**
