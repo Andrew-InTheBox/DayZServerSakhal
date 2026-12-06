@@ -16,6 +16,12 @@ The previous configuration is available in Git at `6b4b54c`. The local `_backups
 
 Sakhal and Nasdara both default to port 2302. Configure distinct game and Steam query ports if running them together.
 
+## PermissionsFramework admins
+
+Manage shared admin assignments in `config/PermissionsFramework/admin-roster.json`. Use the player profile filename without `.json` as the identifier. `Grant` adds the `admin` role. To remove a managed admin, move their identifier from `Grant` to `Revoke`. Players absent from both lists keep their current roles.
+
+The launcher applies the roster before starting DayZ and during `--update-only`. If production uses another launcher, run `powershell.exe -NoProfile -File .\sync_permissions_admins.ps1` while DayZ is stopped. Pass `-Players` if the host uses a different profile location. Player profiles and direct permission overrides stay local. The sync preserves other player fields and roles.
+
 ## Updating an existing server
 
 Run `git fetch origin` and review `git status --short --branch` and `git diff --name-status HEAD origin/master`. Stop the server and its restart launcher before backing up the active mission and its `storage_*` directories, the active profile, `serverDZ.cfg`, `.env`, and the ban and whitelist files. Save the backup outside the checkout.

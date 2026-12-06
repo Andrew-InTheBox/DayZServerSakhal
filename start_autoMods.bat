@@ -58,6 +58,8 @@ if defined missingPayload exit /b 1
 endlocal & set "mods=%mods%" & set "serverMods=%serverMods%"
 call :sync_mod_keys
 if errorlevel 1 exit /b 1
+powershell.exe -NoProfile -NonInteractive -File "%~dp0sync_permissions_admins.ps1"
+if errorlevel 1 exit /b 1
 
 echo Client mods: %mods%
 echo Server-side mods: %serverMods%
