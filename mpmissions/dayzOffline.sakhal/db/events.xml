@@ -1074,9 +1074,9 @@
         </children>
     </event>
     <event name="VehicleBoat">
-        <nominal>14</nominal>
-        <min>11</min>
-        <max>14</max>
+        <nominal>16</nominal>
+        <min>13</min>
+        <max>18</max>
         <lifetime>6000</lifetime>
         <restock>0</restock>
         <saferadius>500</saferadius>
@@ -1092,9 +1092,9 @@
         </children>
     </event>
     <event name="VehicleCivilianSedan">
-        <nominal>4</nominal>
-        <min>2</min>
-        <max>5</max>
+        <nominal>8</nominal>
+        <min>6</min>
+        <max>10</max>
         <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>500</saferadius>
@@ -1111,9 +1111,9 @@
         </children>
     </event>
     <event name="VehicleHatchback02">
-        <nominal>4</nominal>
-        <min>2</min>
-        <max>5</max>
+        <nominal>8</nominal>
+        <min>6</min>
+        <max>10</max>
         <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>500</saferadius>
@@ -1129,9 +1129,9 @@
         </children>
     </event>
     <event name="VehicleMilitaryBoat">
-        <nominal>8</nominal>
-        <min>6</min>
-        <max>8</max>
+        <nominal>10</nominal>
+        <min>8</min>
+        <max>12</max>
         <lifetime>6000</lifetime>
         <restock>0</restock>
         <saferadius>1000</saferadius>
@@ -1147,27 +1147,32 @@
         </children>
     </event>
     <event name="VehicleMotorbike">
-        <nominal>12</nominal>
-        <min>5</min>
-        <max>11</max>
+        <nominal>35</nominal>
+        <min>28</min>
+        <max>42</max>
         <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>500</saferadius>
-        <distanceradius>500</distanceradius>
+        <distanceradius>200</distanceradius>
         <cleanupradius>200</cleanupradius>
         <flags deletable="0" init_random="0" remove_damaged="1"/>
         <position>fixed</position>
         <limit>mixed</limit>
         <active>1</active>
         <children>
-            <child lootmax="0" lootmin="0" max="10" min="6" type="Motorbike_01_Blue"/>
-            <child lootmax="0" lootmin="0" max="10" min="6" type="Motorbike_02_Red"/>
+            <child lootmax="0" lootmin="0" max="6" min="4" type="Motorbike_01_Blue"/>
+            <child lootmax="0" lootmin="0" max="6" min="4" type="Motorbike_01_Red"/>
+            <child lootmax="0" lootmin="0" max="6" min="4" type="Motorbike_01_Yellow"/>
+            <child lootmax="0" lootmin="0" max="6" min="4" type="Motorbike_02_Blue"/>
+            <child lootmax="0" lootmin="0" max="6" min="4" type="Motorbike_02_Green"/>
+            <child lootmax="0" lootmin="0" max="6" min="4" type="Motorbike_02_Red"/>
+            <child lootmax="0" lootmin="0" max="6" min="4" type="Motorbike_02_Yellow"/>
         </children>
     </event>
     <event name="VehicleOffroadHatchback">
-        <nominal>4</nominal>
-        <min>2</min>
-        <max>5</max>
+        <nominal>8</nominal>
+        <min>6</min>
+        <max>10</max>
         <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>500</saferadius>
@@ -1184,9 +1189,9 @@
         </children>
     </event>
     <event name="VehicleSedan02">
-        <nominal>4</nominal>
-        <min>2</min>
-        <max>5</max>
+        <nominal>8</nominal>
+        <min>6</min>
+        <max>10</max>
         <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>500</saferadius>
@@ -1203,9 +1208,9 @@
         </children>
     </event>
     <event name="VehicleTruck01">
-        <nominal>4</nominal>
-        <min>2</min>
-        <max>5</max>
+        <nominal>6</nominal>
+        <min>4</min>
+        <max>8</max>
         <lifetime>300</lifetime>
         <restock>0</restock>
         <saferadius>500</saferadius>
