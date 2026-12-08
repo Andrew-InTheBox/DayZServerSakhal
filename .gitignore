@@ -55,3 +55,4 @@ __pycache__/
 
 # Heatmap is maintained locally. Keep the mod files, including its packed PBO.
 !/_@Heatmap/**
+config/ExpansionMod/AI/Spatial/SpatialPlayerSettings.json
