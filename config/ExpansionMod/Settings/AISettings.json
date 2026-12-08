@@ -4,7 +4,7 @@
     "AccuracyMax": 0.93,
     "ThreatDistanceLimit": 500.0,
     "NoiseInvestigationDistanceLimit": 500.0,
-    "MaxFlankingDistance": 200.0,
+    "MaxFlankingDistance": 150.0,
     "EnableFlankingOutsideCombat": 0,
     "DamageMultiplier": 1.0,
     "DamageReceivedMultiplier": 1.0,
@@ -35,6 +35,7 @@
     "RecreateWeaponNetworkRepresentation": 1,
     "LightingConfigMinNightVisibilityMeters": {
         "0": 100.0,
-        "1": 10.0
+        "1": 10.0,
+        "2": 30.0
     }
 }
