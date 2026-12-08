@@ -877,7 +877,7 @@
         <children/>
     </event>
     <event name="StaticHeliCrash">
-        <nominal>3</nominal>
+        <nominal>4</nominal>
         <min>0</min>
         <max>0</max>
         <lifetime>2100</lifetime>
@@ -891,7 +891,7 @@
         <limit>child</limit>
         <active>1</active>
         <children>
-            <child lootmax="15" lootmin="10" max="3" min="1" type="Wreck_Mi8_Crashed"/>
+            <child lootmax="15" lootmin="10" max="4" min="1" type="Wreck_Mi8_Crashed"/>
         </children>
     </event>
     <event name="StaticMilitaryConvoy">
@@ -911,7 +911,7 @@
         <children/>
     </event>
     <event name="StaticPoliceCar">
-        <nominal>7</nominal>
+        <nominal>9</nominal>
         <min>0</min>
         <max>0</max>
         <lifetime>2500</lifetime>
