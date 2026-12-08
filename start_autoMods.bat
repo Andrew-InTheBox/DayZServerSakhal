@@ -12,7 +12,6 @@ if not defined SERVER_PORT set "SERVER_PORT=2302"
 if not defined ENABLE_SERVER_UPDATE set "ENABLE_SERVER_UPDATE=1"
 if not defined ENABLE_WORKSHOP_UPDATES set "ENABLE_WORKSHOP_UPDATES=1"
 if not defined UPDATE_ON_RESTART set "UPDATE_ON_RESTART=1"
-if not defined ENABLE_SPATIAL_AI set "ENABLE_SPATIAL_AI=0"
 if not defined USE_STEAMCMD set "USE_STEAMCMD=0"
 if not defined SERVER_SOURCE_PATH set "SERVER_SOURCE_PATH=%~dp0..\DayZServer"
 if not defined SERVER_STEAMCMD_PATH set "SERVER_STEAMCMD_PATH=%GAME_INSTALL_DIR%\.steamcmd-server"
@@ -40,9 +39,7 @@ setlocal EnableDelayedExpansion
 set "mods="
 set "serverMods="
 set "missingPayload="
-set "inactiveServerMod="
-if not "%ENABLE_SPATIAL_AI%"=="1" set "inactiveServerMod=_@DayZ-Dynamic-AI-Addon"
-for /d %%D in (@* _@*) do if /i not "%%D"=="!inactiveServerMod!" (
+for /d %%D in (@* _@*) do (
   if not exist "%%D\addons\*.pbo" (
     echo ERROR: "%%D" has no Addons PBOs. Restore the mod payload or enable its update source.
     set "missingPayload=1"
@@ -186,10 +183,7 @@ if not exist "%MOD_SOURCE%\addons\*.pbo" (
   exit /b 0
 )
 echo Syncing "%~1" ^(%MOD_ID%^)...
-set "COPY_EXCLUSIONS="
-rem Keep the legacy Dynamic AI examples and changelog already tracked in this repo.
-if /i "%~1"=="_@DayZ-Dynamic-AI-Addon" set "COPY_EXCLUSIONS=/XD files /XF ChangeLog.txt"
-robocopy "%MOD_SOURCE%" "%GAME_INSTALL_DIR%\%~1" /MIR /W:2 /R:2 /NJH /NJS /NFL /NDL /NP %COPY_EXCLUSIONS%
+robocopy "%MOD_SOURCE%" "%GAME_INSTALL_DIR%\%~1" /MIR /W:2 /R:2 /NJH /NJS /NFL /NDL /NP
 if errorlevel 8 exit /b 1
 exit /b 0
 
