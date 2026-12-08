@@ -5,7 +5,6 @@ $basePath = $PSScriptRoot
 $pathsToRemove = @(
     "mpmissions\dayzOffline.sakhal\storage_1\*",
     "config\ExpansionMod\ATM\*",
-    "config\ExpansionMod\AI\Spatial\SpatialPlayerSettings.json",
     "config\ExpansionMod\Quests\PersistentServerData.json",
     "config\ExpansionMod\Quests\GroupData\*",
     "config\ExpansionMod\Quests\PlayerData\*"
