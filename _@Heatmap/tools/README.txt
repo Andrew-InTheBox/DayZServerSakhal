@@ -5,7 +5,7 @@ The tool requires javascript to be enabled!
 
 How to use:
 
-1. Open the index.html (Nasdara is selected by default).
+1. Open the index.html (Sakhal is selected by default).
 2. Select the map at the top of the page.
 3. Drag and drop any number of heatmap files into the browser window.
 4. Click Merge Data and Map to generate a combined image you can save using right click context
@@ -17,6 +17,11 @@ Adding your own map:
 2. Add the size of your map to mapSize.
 3. Add a link to the image of your map to mapImage.
 4. Open the website in your browser
+
+Sakhal background and alignment:
+- Uses ../../custom_scripts/assets/sakhal-map-background.png directly.
+- World bounds are X and Z 0 to 15360 meters. X increases to the right and Z
+  increases upward. World (7680, 7680) is the center.
 
 Nasdara background and alignment:
 - Uses ../../custom_scripts/assets/nasdara-map-background.png directly.

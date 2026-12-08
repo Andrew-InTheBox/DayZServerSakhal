@@ -59,7 +59,8 @@ html {
 <p>
 Select map:
 <select name="mapSelect" id="mapSelect" onchange="changeMap()">
-<option value="Nasdara" selected>Nasdara</option>
+<option value="Sakhal" selected>Sakhal</option>
+<option value="Nasdara">Nasdara</option>
 <option value="Chernarus">Chernarus</option>
 <option value="Enoch">Livonia</option>
 <option value="Esseker">Esseker</option>
@@ -127,6 +128,8 @@ Time:
 <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
 <script>
 var mapSize = new Map();
+// Bohemia's Sakhal CE Tool map covers X/Z 0–15,360 m.
+mapSize.set("Sakhal", 15360);
 mapSize.set("Nasdara", 16384);
 mapSize.set("Chernarus", 15360);
 mapSize.set("Enoch", 12800);
@@ -135,7 +138,8 @@ mapSize.set("DeerIsle", 16384);
 mapSize.set("Hashima", 5200);
 
 var mapImage = new Map();
-// Resolve from tools/ to the shared server asset; works when opened as a local file.
+// Resolve from tools/ to the shared server assets; works when opened as a local file.
+mapImage.set("Sakhal", "../../custom_scripts/assets/sakhal-map-background.png");
 mapImage.set("Nasdara", "../../custom_scripts/assets/nasdara-map-background.png");
 mapImage.set("Chernarus", "https://github.com/BohemiaInteractive/DayZ-Central-Economy/raw/master/CETool/ChernarusPlus/map.png");
 mapImage.set("Enoch", "https://github.com/BohemiaInteractive/DayZ-Central-Economy/raw/master/CETool/Enoch/map.png");
@@ -259,8 +263,8 @@ function changeMap() {
      if (Number.isFinite(size) && size > 0) mapSize.set("Local Map", size);
   }
   const size = mapSize.get(value);
-  document.getElementById("mapInfo").textContent = value === "Nasdara"
-    ? "Nasdara: X/Z 0–16,384 m. North (increasing Z) is up. The full PNG fills the square world bounds; image and tracks share the same scale."
+  document.getElementById("mapInfo").textContent = value === "Sakhal" || value === "Nasdara"
+    ? value + ": X/Z 0–" + size.toLocaleString("en-US") + " m. North (increasing Z) is up. The full PNG fills the square world bounds; image and tracks share the same scale."
     : value + ": " + (size || "Unknown") + " × " + (size || "Unknown") + " m";
   redrawHeatmap();
 }
