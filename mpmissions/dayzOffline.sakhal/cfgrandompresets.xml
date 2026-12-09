@@ -442,8 +442,8 @@
 			<item name="TortillaBag_Winter" chance="0.5" />
 		</attachments>
 		<attachments chance="0.75" name="HeavyArmorArmy">
-			<item name="PlateCarrierVest_Black" chance="0.5" />
-			<item name="PlateCarrierVest_Green" chance="0.5" />
+			<item name="PlateCarrierVest_Black" chance="0.3" />
+			<item name="PlateCarrierVest_Green" chance="0.3" />
 		</attachments>
 		<attachments chance="1.00" name="HeavyHelmetArmy">
 			<item name="Ssh68Helmet" chance="1.00" />
@@ -456,7 +456,7 @@
 		<attachments chance="0.20" name="hatsPolice">
 				<item name="PoliceCap" chance="1.00" />
 		</attachments>
-		<attachments chance="1.00" name="vestsPolice">
+		<attachments chance="0.50" name="vestsPolice">
 				<item name="PoliceVest" chance="1.00" />
 		</attachments>
 		
