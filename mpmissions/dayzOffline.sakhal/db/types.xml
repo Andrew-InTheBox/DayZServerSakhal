@@ -21370,7 +21370,7 @@
         <value name="Tier4"/>
     </type>
     <type name="ShippingContainerKeys_Green">
-        <nominal>3</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
         <min>0</min>
@@ -21410,7 +21410,7 @@
         <value name="Tier4"/>
     </type>
     <type name="ShippingContainerKeys_Yellow">
-        <nominal>3</nominal>
+        <nominal>2</nominal>
         <lifetime>3600</lifetime>
         <restock>1800</restock>
         <min>0</min>
