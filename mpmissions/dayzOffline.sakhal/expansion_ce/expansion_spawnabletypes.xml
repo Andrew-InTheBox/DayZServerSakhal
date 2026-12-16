@@ -1259,7 +1259,7 @@
 		<attachments chance="0.30">
 			<item name="Mag_Expansion_AWM_5Rnd" chance="1.00" />
 		</attachments>
-		<attachments chance="0.20">
+		<attachments chance="0.35">
 			<item name="Expansion_PMII25Optic" chance="0.50" />
 			<item name="ExpansionHAMROptic" chance="0.10" />
 			<item name="ExpansionReflexMRSOptic" chance="0.05" />
