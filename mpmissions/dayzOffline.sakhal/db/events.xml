@@ -877,8 +877,8 @@
         <children/>
     </event>
     <event name="StaticHeliCrash">
-        <nominal>4</nominal>
-        <min>0</min>
+        <nominal>6</nominal>
+        <min>3</min>
         <max>0</max>
         <lifetime>2100</lifetime>
         <restock>0</restock>
@@ -911,8 +911,8 @@
         <children/>
     </event>
     <event name="StaticPoliceCar">
-        <nominal>9</nominal>
-        <min>0</min>
+        <nominal>15</nominal>
+        <min>10</min>
         <max>0</max>
         <lifetime>2500</lifetime>
         <restock>0</restock>
