@@ -1,23 +1,21 @@
-# Nasdara server setup
+# Sakhal server setup
 
-The active mission is `mpmissions/expansion.nasdara`. It derives from Bohemia's
-`dayzOffline.nasdara` mission. Its `SETUP_NOTES.md` records the Expansion changes.
+This server was cloned from the Nasdara server. The active mission is
+`mpmissions/dayzOffline.sakhal`, based on Bohemia's Sakhal mission.
 
-The active profile is `config/`. `chernarus_config_reference/` is an inactive
-copy of the previous server profile. Check all coordinates, patrols, traders,
-events, and quest locations against Nasdara before migrating its settings.
+The active profile is `config/`. Check all inherited coordinates, patrols,
+traders, events, and quest locations against Sakhal before using them.
 
 The launcher is `start_autoMods.bat`, and `serverDZ.cfg` loads
-`expansion.nasdara`. The launcher currently loads the core Expansion stack.
-Other copied mods are available but are not enabled in its mod list.
+`dayzOffline.sakhal`. The launcher loads root-level `@*` directories as
+client mods and `_@*` directories as server-side mods.
 
 The official vanilla source is:
-`C:\Users\andre\OneDrive\Documents\DayZ Official Mission Files\bohemia_repo_official\DayZ-Central-Economy\dayzOffline.nasdara`
+`C:\Users\andre\OneDrive\Documents\DayZ Official Mission Files\bohemia_repo_official\DayZ-Central-Economy\dayzOffline.sakhal`
 
 We use the core components of the **DayZ Expansion** mod:
 
 - Docs: https://github.com/salutesh/DayZ-Expansion-Scripts/wiki
-- Local copy: `docs\dayz-expansion`
 
 General DayZ modding info: https://github.com/StarDZ-Team/DayZ-Modding-Wiki/tree/main
 
@@ -25,7 +23,7 @@ General DayZ modding info: https://github.com/StarDZ-Team/DayZ-Modding-Wiki/tree
 
 | Purpose | Path |
 |---|---|
-| AI/bot patrol settings | `mpmissions\expansion.nasdara\expansion\settings\AIPatrolSettings.json` |
+| AI/bot patrol settings | `mpmissions\dayzOffline.sakhal\expansion\settings\AIPatrolSettings.json` |
 | Global AI settings | `config\ExpansionMod\Settings\AISettings.json` |
 | AI death loot drops | `config\ExpansionMod\AI\LootDrops\*.json` |
 | Patrol loadouts | `config\ExpansionMod\Loadouts\*.json` |
@@ -61,7 +59,7 @@ Each category has four flags (`1` = on, `0` = off):
 - `respawn` — respawning
 - `save` — save to persistence files
 
-**Reference values (also match the active Nasdara economy.xml at merge time):**
+**Values in `mpmissions/dayzOffline.sakhal/db/economy.xml`:**
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
