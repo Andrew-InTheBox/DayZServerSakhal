@@ -547,11 +547,11 @@
     </type>
 	<!-- AMMO -->
 	<type name="Expansion_Ammo_8mm">
-        <nominal>40</nominal>
+        <nominal>53</nominal>
         <lifetime>7200</lifetime>
         <restock>800</restock>
-        <min>30</min>
-        <quantmin>10</quantmin>
+        <min>42</min>
+        <quantmin>40</quantmin>
         <quantmax>80</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
@@ -591,10 +591,10 @@
         <value name="Tier4"/>
     </type>
 	<type name="Ammo_Expansion_M203_Smoke_White">
-        <nominal>10</nominal>
+        <nominal>1</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -604,10 +604,10 @@
         <usage name="Police"/>
     </type>
 	<type name="Ammo_Expansion_M203_Smoke_Red">
-        <nominal>10</nominal>
+        <nominal>1</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -617,10 +617,10 @@
         <usage name="Police"/>
     </type>
 	<type name="Ammo_Expansion_M203_Smoke_Green">
-        <nominal>10</nominal>
+        <nominal>1</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -630,10 +630,10 @@
         <usage name="Police"/>
     </type>
 	<type name="Ammo_Expansion_M203_Smoke_Yellow">
-        <nominal>10</nominal>
+        <nominal>1</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -643,10 +643,10 @@
         <usage name="Police"/>
     </type>
 	<type name="Ammo_Expansion_M203_Smoke_Purple">
-        <nominal>10</nominal>
+        <nominal>1</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -656,10 +656,10 @@
         <usage name="Police"/>
     </type>
 	<type name="Ammo_Expansion_M203_Smoke_Teargas">
-        <nominal>10</nominal>
+        <nominal>1</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -669,10 +669,10 @@
         <usage name="Police"/>
     </type>
 	<type name="Ammo_Expansion_M203_Sticky_Smoke_White">
-        <nominal>10</nominal>
+        <nominal>1</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -682,10 +682,10 @@
         <usage name="Police"/>
     </type>
 	<type name="Ammo_Expansion_M203_Sticky_Smoke_Red">
-        <nominal>10</nominal>
+        <nominal>1</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -695,10 +695,10 @@
         <usage name="Police"/>
     </type>
 	<type name="Ammo_Expansion_M203_Sticky_Smoke_Green">
-        <nominal>10</nominal>
+        <nominal>1</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -708,10 +708,10 @@
         <usage name="Police"/>
     </type>
 	<type name="Ammo_Expansion_M203_Sticky_Smoke_Yellow">
-        <nominal>10</nominal>
+        <nominal>1</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -721,10 +721,10 @@
         <usage name="Police"/>
     </type>
 	<type name="Ammo_Expansion_M203_Sticky_Smoke_Purple">
-        <nominal>10</nominal>
+        <nominal>1</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -734,10 +734,10 @@
         <usage name="Police"/>
     </type>
 	<type name="Ammo_Expansion_M203_Sticky_Smoke_Teargas">
-        <nominal>10</nominal>
+        <nominal>1</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -759,11 +759,11 @@
         <usage name="Military"/>
     </type>
     <type name="Ammo_Expansion_46x30">
-        <nominal>20</nominal>
+        <nominal>27</nominal>
         <lifetime>10800</lifetime>
         <restock>0</restock>
-        <min>12</min>
-        <quantmin>25</quantmin>
+        <min>22</min>
+        <quantmin>40</quantmin>
         <quantmax>80</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
@@ -771,11 +771,11 @@
         <usage name="Military"/>
     </type>
     <type name="Ammo_Expansion_338">
-        <nominal>20</nominal>
+        <nominal>27</nominal>
         <lifetime>10800</lifetime>
         <restock>0</restock>
-        <min>12</min>
-        <quantmin>20</quantmin>
+        <min>22</min>
+        <quantmin>40</quantmin>
         <quantmax>80</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
