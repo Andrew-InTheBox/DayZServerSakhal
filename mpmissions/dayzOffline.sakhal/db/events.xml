@@ -55,7 +55,7 @@
         </children>
     </event>
     <event name="AnimalBear">
-        <nominal>5</nominal>
+        <nominal>8</nominal>
         <min>3</min>
         <max>3</max>
         <lifetime>180</lifetime>
@@ -112,7 +112,7 @@
         </children>
     </event>
     <event name="AnimalGoat">
-        <nominal>5</nominal>
+        <nominal>8</nominal>
         <min>2</min>
         <max>3</max>
         <lifetime>180</lifetime>
@@ -149,7 +149,7 @@
         </children>
     </event>
     <event name="AnimalReindeer">
-        <nominal>6</nominal>
+        <nominal>9</nominal>
         <min>4</min>
         <max>6</max>
         <lifetime>180</lifetime>
@@ -185,7 +185,7 @@
         </children>
     </event>
     <event name="AnimalSheep">
-        <nominal>5</nominal>
+        <nominal>8</nominal>
         <min>2</min>
         <max>4</max>
         <lifetime>180</lifetime>
