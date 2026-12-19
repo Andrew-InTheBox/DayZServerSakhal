@@ -912,8 +912,8 @@
     </event>
     <event name="StaticPoliceCar">
         <nominal>15</nominal>
-        <min>10</min>
-        <max>0</max>
+        <min>12</min>
+        <max>17</max>
         <lifetime>2500</lifetime>
         <restock>0</restock>
         <saferadius>200</saferadius>
